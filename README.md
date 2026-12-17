@@ -1,0 +1,2 @@
+# FAKE-NEWS-DETECTOR
+fake news
